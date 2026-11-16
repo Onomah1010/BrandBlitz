@@ -9,8 +9,6 @@ out
 build
 
 # Environment files
-.env
-.env.local
 .env.*.local
 .env.prod
 
@@ -31,7 +29,6 @@ package-lock.json
 Thumbs.db
 
 # IDE
-.vscode/*
 !.vscode/extensions.json
 !.vscode/settings.json
 .idea
@@ -56,10 +53,10 @@ data/
 *.tsbuildinfo
 
 fix.md
-.env.*
 !.env.example
 !.env.sample
 !apps/api/.env.test
 
 # k6 load-test fixtures and results (tests/load/)
 tests/load/.data/
+config.bat

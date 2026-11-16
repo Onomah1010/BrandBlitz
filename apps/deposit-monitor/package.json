@@ -7,9 +7,9 @@
   },
   "main": "dist/index.js",
   "scripts": {
-    "dev": "tsx --env-file-if-exists ../../.env watch src/index.ts",
-    "build": "tsup",
-    "start": "node dist/index.js",
+    "dev": "node init && tsx --env-file-if-exists ../../.env watch src/index.ts",
+    "build": "node init && tsup",
+    "start": "node init && node dist/index.js",
     "lint": "eslint src",
     "type-check": "tsc --noEmit",
     "test": "corepack pnpm exec vitest run"
