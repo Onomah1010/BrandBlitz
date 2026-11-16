@@ -6,10 +6,10 @@
     "node": ">=22.14.0 <23"
   },
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
     "analyze": "ANALYZE=true NEXT_PUBLIC_API_URL=http://localhost/api next build --webpack",
-    "start": "next start",
+    "start": "node init && next start",
     "a11y": "playwright test -c ../../e2e/playwright.config.ts a11y",
     "lint": "next lint",
     "knip": "knip",
